@@ -33,6 +33,8 @@ uv run ruff check
 uv run ty check
 ```
 
+Run `uv run ruff format` after any code change, before running the checks above.
+
 To run only the comparison tests:
 
 ```bash
