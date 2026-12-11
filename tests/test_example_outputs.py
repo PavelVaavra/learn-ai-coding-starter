@@ -13,6 +13,7 @@ EXAMPLES = Path(__file__).resolve().parent.parent / "examples"
     ("filename", "expected"),
     [
         ("equality.slop", "✅\n❌\n❌\n"),
+        ("short-circuit.slop", "❌\n✅\n"),
     ],
 )
 def test_example_output(filename: str, expected: str):
